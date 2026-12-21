@@ -1,0 +1,31 @@
+{
+  "notice": "100% synthetic portfolio sample. No operational, customer, supplier, company, or financial data.",
+  "months": {
+    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "pt": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
+  },
+  "regions": {
+    "all": {
+      "skus": 1248, "critical": 14, "coverage": 2.4, "otif": 91.2,
+      "stock": [860, 910, 875, 940, 990, 960, 1035, 1005, 1090, 1120, 1080, 1175],
+      "demand": [650, 690, 720, 675, 740, 710, 760, 785, 730, 810, 790, 835],
+      "requests": 7, "lowCoverage": 3, "overdue": 2
+    },
+    "north": {
+      "skus": 486, "critical": 6, "coverage": 2.1, "otif": 88.6,
+      "stock": [320, 350, 340, 365, 390, 372, 415, 400, 440, 458, 432, 478],
+      "demand": [270, 281, 290, 285, 307, 296, 319, 330, 310, 345, 336, 351],
+      "requests": 3, "lowCoverage": 2, "overdue": 1
+    },
+    "south": {
+      "skus": 762, "critical": 8, "coverage": 2.6, "otif": 93.4,
+      "stock": [540, 560, 535, 575, 600, 588, 620, 605, 650, 662, 648, 697],
+      "demand": [380, 409, 430, 390, 433, 414, 441, 455, 420, 465, 454, 484],
+      "requests": 4, "lowCoverage": 1, "overdue": 1
+    }
+  },
+  "hero": {
+    "internal": [302, 318, 335, 321, 360, 351, 379, 390, 402, 415, 404, 430],
+    "external": [112, 107, 118, 125, 113, 120, 115, 121, 108, 128, 124, 132]
+  }
+}
