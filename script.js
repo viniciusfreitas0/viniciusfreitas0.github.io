@@ -8,7 +8,8 @@
   const resetButton = document.getElementById('resetFilters');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const currentScript = document.currentScript || document.querySelector('script[src$="script.js"]');
-  let language = root.lang && root.lang.toLowerCase().startsWith('pt') ? 'pt' : 'en';
+  // Default language is PT-BR unless the URL or a saved preference says otherwise.
+  let language = 'pt';
   let heroChart = null;
   let inventoryChart = null;
   let p1Data = null;
@@ -20,7 +21,7 @@
     themeToDark: { en: 'Switch to dark theme', pt: 'Alternar para o tema escuro' },
     languageToPt: { en: 'Change language to Portuguese', pt: 'Mudar idioma para português' },
     languageToEn: { en: 'Change language to English', pt: 'Mudar idioma para inglês' },
-    chartHero: { en: 'Illustrative monthly work orders chart using synthetic data', pt: 'Gráfico ilustrativo de ordens de serviço mensais com dados sintéticos' },
+    chartHero: { en: 'Illustrative monthly shipped-orders chart using synthetic data', pt: 'Gráfico ilustrativo de pedidos expedidos por mês com dados sintéticos' },
     chartInventory: { en: 'Synthetic inventory versus demand chart', pt: 'Gráfico sintético de estoque comparado à demanda' }
   };
   const t = (key) => (labels[key] && labels[key][language]) || key;
@@ -67,7 +68,26 @@
       languageButton.textContent = language === 'en' ? 'PT' : 'EN';
       languageButton.setAttribute('aria-label', t(language === 'en' ? 'languageToPt' : 'languageToEn'));
     }
-    if (regionFilter) regionFilter.setAttribute('aria-label', language === 'en' ? 'Filter by branch region' : 'Filtrar por região da filial');
+    const ariaText = language === 'en' ? {
+      home: 'Vinicius de Freitas Ventura home', nav: 'Primary navigation',
+      hero: labels.chartHero.en, inventory: labels.chartInventory.en, focus: 'Areas of focus',
+      p2: 'Synthetic fulfillment operations demo chart', p3: 'Synthetic ERP and WMS reconciliation chart',
+      diagram: 'Logical case diagram; not a production topology.'
+    } : {
+      home: 'Página inicial de Vinicius de Freitas Ventura', nav: 'Navegação principal',
+      hero: labels.chartHero.pt, inventory: labels.chartInventory.pt, focus: 'Áreas de atuação',
+      p2: 'Gráfico sintético da demo de operações de expedição', p3: 'Gráfico sintético de conciliação entre ERP e WMS',
+      diagram: 'Diagrama lógico do case; não é uma topologia de produção.'
+    };
+    document.querySelectorAll('.wordmark[aria-label]').forEach((node) => node.setAttribute('aria-label', ariaText.home));
+    document.querySelectorAll('.main-nav[aria-label]').forEach((node) => node.setAttribute('aria-label', ariaText.nav));
+    document.querySelectorAll('.proof-strip[aria-label]').forEach((node) => node.setAttribute('aria-label', ariaText.focus));
+    document.querySelectorAll('[data-p2-chart][aria-label]').forEach((node) => node.setAttribute('aria-label', ariaText.p2));
+    document.querySelectorAll('[data-p3-chart][aria-label]').forEach((node) => node.setAttribute('aria-label', ariaText.p3));
+    document.querySelectorAll('img[alt]').forEach((node) => { if (/diagram/i.test(node.getAttribute('src') || '')) node.setAttribute('alt', ariaText.diagram); });
+    const description = document.querySelector('meta[name="description"][data-desc-en]');
+    if (description) description.setAttribute('content', description.dataset[language === 'pt' ? 'descPt' : 'descEn']);
+    if (regionFilter) regionFilter.setAttribute('aria-label', language === 'en' ? 'Filter by distribution center' : 'Filtrar por centro de distribuição');
     if (periodFilter) periodFilter.setAttribute('aria-label', language === 'en' ? 'Select period' : 'Selecionar período');
     const hero = document.getElementById('heroChart');
     const inventory = document.getElementById('inventoryChart');
@@ -81,11 +101,24 @@
     applyLanguage(language === 'en' ? 'pt' : 'en');
     try { localStorage.setItem('portfolio-language', language); } catch (_) { /* optional */ }
   });
-  // Restore the language chosen on any other page of the portfolio.
-  try {
-    const savedLanguage = localStorage.getItem('portfolio-language');
-    if (savedLanguage === 'pt' || savedLanguage === 'en') language = savedLanguage;
-  } catch (_) { /* optional */ }
+  // Initial language priority: ?lang=en|pt in the URL (saved for other pages), then the saved preference, then PT-BR.
+  const normalizeLanguage = (value) => {
+    const v = String(value || '').trim().toLowerCase();
+    if (v === 'en' || v.startsWith('en-')) return 'en';
+    if (v === 'pt' || v.startsWith('pt-')) return 'pt';
+    return null;
+  };
+  let urlLanguage = null;
+  try { urlLanguage = normalizeLanguage(new URLSearchParams(window.location.search).get('lang')); } catch (_) { /* optional */ }
+  if (urlLanguage) {
+    language = urlLanguage;
+    try { localStorage.setItem('portfolio-language', language); } catch (_) { /* optional */ }
+  } else {
+    try {
+      const savedLanguage = normalizeLanguage(localStorage.getItem('portfolio-language'));
+      if (savedLanguage) language = savedLanguage;
+    } catch (_) { /* optional */ }
+  }
   // Keep tabs in sync when the language changes elsewhere.
   window.addEventListener('storage', (event) => {
     if (event.key === 'portfolio-language' && (event.newValue === 'pt' || event.newValue === 'en') && event.newValue !== language) applyLanguage(event.newValue);
@@ -168,8 +201,8 @@
     const start = Math.max(0, 12 - period);
     const months = p1Data.months[language].slice(start);
     if (heroChart) {
-      const factor = region === 'north' ? 0.72 : region === 'south' ? 0.88 : 1;
-      const names = language === 'en' ? ['Internal', 'External'] : ['Interno', 'Externo'];
+      const factor = { north: 0.64, south: 0.81, west: 0.57, east: 0.7 }[region] ?? 1;
+      const names = language === 'en' ? ['Own team', 'Partners'] : ['Equipe própria', 'Parceiros'];
       heroChart.setOption({ animationDuration: 450, color: [css('--lime'), css('--teal')], grid: { left: 4, right: 4, top: 8, bottom: 8 },
         xAxis: { type: 'category', data: months, show: false, boundaryGap: false }, yAxis: { type: 'value', show: false, min: 0 },
         tooltip: { trigger: 'axis', backgroundColor: css('--surface'), borderColor: css('--border'), textStyle: { color: css('--text'), fontSize: 11, fontFamily: 'IBM Plex Mono' }, valueFormatter: (v) => number(v) },
@@ -183,7 +216,7 @@
     const kpis = {
       kpiSkus: number(d.skus),
       kpiCritical: number(d.critical),
-      kpiCoverage: `${number(d.coverage, 1)} <small>${language === 'en' ? 'mo' : 'meses'}</small>`,
+      kpiCoverage: `${number(d.coverage, 1)} <small>${language === 'en' ? 'wk' : 'sem'}</small>`,
       kpiOtif: `${number(d.otif, 1)}<small>%</small>`
     };
     Object.entries(kpis).forEach(([id, value]) => { const node = document.getElementById(id); if (node) node.innerHTML = value; });
@@ -211,8 +244,8 @@
     const summary = document.getElementById('chartSummary');
     if (summary) {
       const regionName = language === 'en'
-        ? (region === 'all' ? 'all regions' : region === 'north' ? 'North & Northeast' : 'South & Southeast')
-        : (region === 'all' ? 'todas as regiões' : region === 'north' ? 'Norte e Nordeste' : 'Sul e Sudeste');
+        ? (region === 'all' ? 'all distribution centers' : ({ north: 'CD-Norte', south: 'CD-Sul', west: 'CD-Oeste', east: 'CD-Leste' }[region] || region))
+        : (region === 'all' ? 'todos os centros de distribuição' : ({ north: 'CD-Norte', south: 'CD-Sul', west: 'CD-Oeste', east: 'CD-Leste' }[region] || region));
       summary.textContent = language === 'en'
         ? `Synthetic ${period}-month view for ${regionName}: closing stock is compared with monthly demand.`
         : `Visão sintética de ${period} meses para ${regionName}: estoque final comparado à demanda mensal.`;

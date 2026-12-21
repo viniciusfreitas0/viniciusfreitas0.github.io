@@ -8,9 +8,9 @@
   const fmt = (value, digits = 0) => new Intl.NumberFormat(locale(), { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value);
   const css = (name) => getComputedStyle(root).getPropertyValue(name).trim();
   const labels = {
-    regions: { north: ['North', 'Norte'], central: ['Central', 'Centro'], south: ['South', 'Sul'] },
-    reasons: { preventive: ['Preventive', 'Preventiva'], corrective: ['Corrective', 'Corretiva'], mobile: ['Mobile workshop', 'Oficina móvel'], parts: ['Parts / stores', 'Peças / almoxarifado'] },
-    categories: { battery: ['Battery', 'Bateria'], oil_filter: ['Oil filter', 'Filtro de óleo'], engine_oil: ['Engine oil', 'Óleo de motor'], brake_pads: ['Brake pads', 'Pastilha de freio'], tires: ['Tires', 'Pneus'], other: ['Other', 'Outros'] }
+    regions: { north: ['North regional', 'Regional Norte'], central: ['Central regional', 'Regional Centro'], south: ['South regional', 'Regional Sul'] },
+    reasons: { replenishment: ['Store replenishment shipping', 'Expedição de reposição de lojas'], ecommerce: ['E-commerce orders', 'Pedidos de e-commerce'], assistance: ['Technical assistance', 'Assistência técnica'], returns: ['Returns handling', 'Tratamento de devoluções'] },
+    categories: { audio: ['Audio', 'Áudio'], power: ['Power', 'Energia'], network: ['Network', 'Rede'], peripherals: ['Peripherals', 'Periféricos'], displays: ['Displays', 'Telas'], sensors: ['Sensors', 'Sensores'] }
   };
   const dayUnit = (value, lang) => { const shown = Math.round(Number(value)); return lang === 'en' ? (shown === 1 ? 'day' : 'days') : (shown === 1 ? 'dia' : 'dias'); };
   const label = (group, key) => labels[group][key][getLanguage() === 'pt' ? 1 : 0];
@@ -67,7 +67,7 @@
       container.querySelector('[data-p2-kpi="completed"]').textContent = fmt(done);
       container.querySelector('[data-p2-kpi="internal-share"]').textContent = `${fmt(share, 1)}%`;
       container.querySelector('[data-p2-kpi="capacity"]').textContent = `${fmt(utilization, 1)}%`;
-      const lineNames = lang === 'en' ? ['Internal completed', 'External completed', 'Available capacity'] : ['Concluído interno', 'Concluído externo', 'Capacidade disponível'];
+      const lineNames = lang === 'en' ? ['Own team completed', 'Partners completed', 'Available capacity'] : ['Concluído pela equipe própria', 'Concluído por parceiros', 'Capacidade disponível'];
       const chartLabels = buckets.map((row) => months[row.monthIndex]);
       const option = chartCommon();
       option.color = [css('--lime'), css('--teal'), css('--text-3')];
@@ -77,7 +77,7 @@
       option.xAxis.name = lang === 'en' ? 'Month' : 'Mês';
       option.xAxis.nameLocation = 'middle'; option.xAxis.nameGap = 34;
       option.xAxis.nameTextStyle = { color: css('--text-3'), fontSize: 11, fontFamily: 'DM Sans' };
-      option.yAxis.name = lang === 'en' ? 'Work orders / capacity slots' : 'Ordens / vagas de capacidade';
+      option.yAxis.name = lang === 'en' ? 'Orders & repairs / daily capacity' : 'Pedidos e reparos / capacidade diária';
       option.yAxis.nameLocation = 'middle'; option.yAxis.nameGap = 47;
       option.series = [
         { name: lineNames[0], type: 'bar', stack: 'done', barMaxWidth: 28, data: buckets.map((row) => row.internal) },
@@ -124,8 +124,8 @@
       const rows = data.rows.filter((row) => (category.value === 'all' || row.category === category.value) &&
         (status.value === 'all' || row.status === status.value));
       const labelsForChart = rows.map((row) => label('categories', row.category));
-      const erpName = lang === 'en' ? 'ERP issue quantity' : 'Saídas no ERP';
-      const fleetName = lang === 'en' ? 'Fleet-system quantity' : 'Quantidade no sistema de frota';
+      const erpName = lang === 'en' ? 'ERP financial balance' : 'Saldo no ERP financeiro';
+      const wmsName = lang === 'en' ? 'WMS stock balance' : 'Saldo no WMS de estoque';
       const totalDiff = rows.reduce((sum, row) => sum + Math.abs(row.delta), 0);
       const reviewRows = rows.filter((row) => row.status === 'review').length;
       const uses = rows.reduce((sum, row) => sum + row.reportUses, 0);
@@ -136,24 +136,24 @@
       const option = chartCommon();
       option.color = [css('--lime'), css('--teal')];
       option.grid = { left: 66, right: 14, top: 18, bottom: 76 };
-      option.legend.data = [erpName, fleetName];
+      option.legend.data = [erpName, wmsName];
       option.xAxis.data = labelsForChart;
       option.xAxis.axisLabel = { color: css('--text-3'), fontSize: 11, fontFamily: 'DM Sans', interval: 0, rotate: labelsForChart.length > 4 ? 18 : 0 };
-      option.xAxis.name = lang === 'en' ? 'Synthetic item category' : 'Categoria sintética de item';
+      option.xAxis.name = lang === 'en' ? 'Synthetic SKU category' : 'Categoria sintética de SKU';
       option.xAxis.nameLocation = 'middle'; option.xAxis.nameGap = 46;
       option.xAxis.nameTextStyle = { color: css('--text-3'), fontSize: 11, fontFamily: 'DM Sans' };
       option.yAxis.name = lang === 'en' ? 'Quantity (units)' : 'Quantidade (unidades)';
       option.yAxis.nameLocation = 'middle'; option.yAxis.nameGap = 48;
       option.series = [
         { name: erpName, type: 'bar', barMaxWidth: 22, data: rows.map((row) => row.erpQuantity) },
-        { name: fleetName, type: 'bar', barMaxWidth: 22, data: rows.map((row) => row.fleetQuantity) }
+        { name: wmsName, type: 'bar', barMaxWidth: 22, data: rows.map((row) => row.wmsQuantity) }
       ];
       chart.setOption(option, true);
       if (tbody) {
         tbody.replaceChildren();
         rows.forEach((row) => {
           const tr = document.createElement('tr');
-          const values = [label('categories', row.category), fmt(row.erpQuantity), fmt(row.fleetQuantity), `${row.delta > 0 ? '+' : ''}${fmt(row.delta)}`,
+          const values = [label('categories', row.category), fmt(row.erpQuantity), fmt(row.wmsQuantity), `${row.delta > 0 ? '+' : ''}${fmt(row.delta)}`,
             lang === 'en' ? (row.status === 'review' ? 'Review' : 'Matched') : (row.status === 'review' ? 'Revisar' : 'Conciliado'),
             `${fmt(row.slaDays)} ${dayUnit(row.slaDays, lang)}`];
           values.forEach((value) => { const td = document.createElement('td'); td.textContent = value; tr.appendChild(td); });

@@ -238,7 +238,7 @@ h1 em { color: var(--lime); font-style: normal; }
 .contact-card h2 { max-width: 620px; font-size: clamp(32px, 4vw, 48px); }
 .contact-card > div:first-child > p:last-child { margin: 14px 0 0; color: var(--text-2); font-size: 11px; }
 .contact-actions { display: grid; justify-items: start; gap: 10px; flex: 0 0 auto; }
-.contact-placeholder { max-width: 220px; color: var(--text-3); font-size: 8px; }
+.contact-email { max-width: 220px; color: var(--text-3); font-size: 8px; }
 .site-footer { min-height: 75px; border-top: 1px solid var(--border-soft); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--text-3); font-size: 9px; }
 .footer-mark { color: var(--text); font-size: 20px; }
 .back-top { display: inline-flex; gap: 8px; align-items: center; color: var(--text-2); }
@@ -379,7 +379,7 @@ html[data-theme="light"] .reset-button:hover { background: rgba(45,98,66,.06); }
 .chart-title > div > span, .chart-title small, .chart-text-summary,
 .insight-number, .insight-item strong, .insight-item p, .insight-foot,
 .demo-disclaimer, .disclaimer-mark, .stack-list > div > span, .stack-list p,
-.contact-card > div:first-child > p:last-child, .contact-placeholder,
+.contact-card > div:first-child > p:last-child, .contact-email,
 .site-footer, .site-footer > span, .back-top, .case-eyebrow,
 .case-meta, .case-badge, .case-demo-kicker, .demo-controls label,
 .demo-controls select, .demo-kpi span, .demo-table th, .case-note,

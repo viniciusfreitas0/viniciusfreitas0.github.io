@@ -1,754 +1,754 @@
 {
-  "notice": "Synthetic portfolio demo data only. Region and service labels are fictional; figures are not operational metrics.",
-  "months": {
-    "en": [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "May",
-      "Jun"
-    ],
-    "pt": [
-      "Jan",
-      "Fev",
-      "Mar",
-      "Abr",
-      "Mai",
-      "Jun"
-    ]
-  },
-  "regions": [
-    "north",
-    "central",
-    "south"
+ "notice": "Synthetic portfolio demo data only, for a fictional electronics retail fulfillment operation. Regional and operation labels are fictional; figures are not operational metrics.",
+ "months": {
+  "en": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
   ],
-  "reasons": [
-    "preventive",
-    "corrective",
-    "mobile",
-    "parts"
-  ],
-  "rows": [
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 0,
-      "internal": 39,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 34
-    },
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 1,
-      "internal": 40,
-      "external": 9,
-      "businessDays": 20,
-      "capacityPerWorkday": 4,
-      "released": 38
-    },
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 2,
-      "internal": 42,
-      "external": 10,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 42
-    },
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 3,
-      "internal": 44,
-      "external": 12,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 41
-    },
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 4,
-      "internal": 45,
-      "external": 9,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 42
-    },
-    {
-      "region": "north",
-      "reason": "preventive",
-      "monthIndex": 5,
-      "internal": 43,
-      "external": 9,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 42
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 0,
-      "internal": 28,
-      "external": 6,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 25
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 1,
-      "internal": 29,
-      "external": 7,
-      "businessDays": 20,
-      "capacityPerWorkday": 3,
-      "released": 28
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 2,
-      "internal": 30,
-      "external": 8,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 3,
-      "internal": 31,
-      "external": 6,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 27
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 4,
-      "internal": 32,
-      "external": 7,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "north",
-      "reason": "corrective",
-      "monthIndex": 5,
-      "internal": 31,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 0,
-      "internal": 13,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 12
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 1,
-      "internal": 13,
-      "external": 3,
-      "businessDays": 20,
-      "capacityPerWorkday": 2,
-      "released": 12
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 2,
-      "internal": 14,
-      "external": 3,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 14
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 3,
-      "internal": 15,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 13
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 4,
-      "internal": 15,
-      "external": 4,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 15
-    },
-    {
-      "region": "north",
-      "reason": "mobile",
-      "monthIndex": 5,
-      "internal": 14,
-      "external": 4,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 14
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 0,
-      "internal": 10,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 1,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 20,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 2,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 3,
-      "internal": 11,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 4,
-      "internal": 12,
-      "external": 3,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 12
-    },
-    {
-      "region": "north",
-      "reason": "parts",
-      "monthIndex": 5,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 0,
-      "internal": 35,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 31
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 1,
-      "internal": 37,
-      "external": 8,
-      "businessDays": 20,
-      "capacityPerWorkday": 3,
-      "released": 35
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 2,
-      "internal": 38,
-      "external": 9,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 38
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 3,
-      "internal": 39,
-      "external": 10,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 36
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 4,
-      "internal": 41,
-      "external": 8,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 38
-    },
-    {
-      "region": "central",
-      "reason": "preventive",
-      "monthIndex": 5,
-      "internal": 39,
-      "external": 8,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 38
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 0,
-      "internal": 27,
-      "external": 6,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 24
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 1,
-      "internal": 28,
-      "external": 7,
-      "businessDays": 20,
-      "capacityPerWorkday": 3,
-      "released": 27
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 2,
-      "internal": 29,
-      "external": 8,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 3,
-      "internal": 30,
-      "external": 6,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 27
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 4,
-      "internal": 31,
-      "external": 7,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 29
-    },
-    {
-      "region": "central",
-      "reason": "corrective",
-      "monthIndex": 5,
-      "internal": 30,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 0,
-      "internal": 13,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 12
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 1,
-      "internal": 14,
-      "external": 4,
-      "businessDays": 20,
-      "capacityPerWorkday": 2,
-      "released": 14
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 2,
-      "internal": 14,
-      "external": 3,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 14
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 3,
-      "internal": 14,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 13
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 4,
-      "internal": 15,
-      "external": 4,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 15
-    },
-    {
-      "region": "central",
-      "reason": "mobile",
-      "monthIndex": 5,
-      "internal": 14,
-      "external": 4,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 14
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 0,
-      "internal": 10,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 1,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 20,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 2,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 3,
-      "internal": 11,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 4,
-      "internal": 12,
-      "external": 3,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 12
-    },
-    {
-      "region": "central",
-      "reason": "parts",
-      "monthIndex": 5,
-      "internal": 11,
-      "external": 2,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 10
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 0,
-      "internal": 48,
-      "external": 9,
-      "businessDays": 22,
-      "capacityPerWorkday": 4,
-      "released": 42
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 1,
-      "internal": 50,
-      "external": 11,
-      "businessDays": 20,
-      "capacityPerWorkday": 4,
-      "released": 47
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 2,
-      "internal": 52,
-      "external": 12,
-      "businessDays": 21,
-      "capacityPerWorkday": 4,
-      "released": 51
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 3,
-      "internal": 54,
-      "external": 14,
-      "businessDays": 22,
-      "capacityPerWorkday": 4,
-      "released": 50
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 4,
-      "internal": 56,
-      "external": 11,
-      "businessDays": 21,
-      "capacityPerWorkday": 4,
-      "released": 52
-    },
-    {
-      "region": "south",
-      "reason": "preventive",
-      "monthIndex": 5,
-      "internal": 53,
-      "external": 11,
-      "businessDays": 22,
-      "capacityPerWorkday": 4,
-      "released": 51
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 0,
-      "internal": 34,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 30
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 1,
-      "internal": 36,
-      "external": 9,
-      "businessDays": 20,
-      "capacityPerWorkday": 4,
-      "released": 35
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 2,
-      "internal": 37,
-      "external": 10,
-      "businessDays": 21,
-      "capacityPerWorkday": 4,
-      "released": 38
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 3,
-      "internal": 38,
-      "external": 7,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 33
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 4,
-      "internal": 40,
-      "external": 9,
-      "businessDays": 21,
-      "capacityPerWorkday": 4,
-      "released": 38
-    },
-    {
-      "region": "south",
-      "reason": "corrective",
-      "monthIndex": 5,
-      "internal": 38,
-      "external": 9,
-      "businessDays": 22,
-      "capacityPerWorkday": 3,
-      "released": 38
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 0,
-      "internal": 19,
-      "external": 5,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 18
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 1,
-      "internal": 19,
-      "external": 5,
-      "businessDays": 20,
-      "capacityPerWorkday": 3,
-      "released": 18
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 2,
-      "internal": 20,
-      "external": 4,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 19
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 3,
-      "internal": 21,
-      "external": 5,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 19
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 4,
-      "internal": 21,
-      "external": 5,
-      "businessDays": 21,
-      "capacityPerWorkday": 3,
-      "released": 20
-    },
-    {
-      "region": "south",
-      "reason": "mobile",
-      "monthIndex": 5,
-      "internal": 20,
-      "external": 5,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 20
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 0,
-      "internal": 16,
-      "external": 4,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 15
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 1,
-      "internal": 16,
-      "external": 3,
-      "businessDays": 20,
-      "capacityPerWorkday": 2,
-      "released": 15
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 2,
-      "internal": 17,
-      "external": 4,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 17
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 3,
-      "internal": 18,
-      "external": 4,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 16
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 4,
-      "internal": 18,
-      "external": 5,
-      "businessDays": 21,
-      "capacityPerWorkday": 2,
-      "released": 18
-    },
-    {
-      "region": "south",
-      "reason": "parts",
-      "monthIndex": 5,
-      "internal": 17,
-      "external": 3,
-      "businessDays": 22,
-      "capacityPerWorkday": 2,
-      "released": 16
-    }
+  "pt": [
+   "Jan",
+   "Fev",
+   "Mar",
+   "Abr",
+   "Mai",
+   "Jun"
   ]
+ },
+ "regions": [
+  "north",
+  "central",
+  "south"
+ ],
+ "reasons": [
+  "replenishment",
+  "ecommerce",
+  "assistance",
+  "returns"
+ ],
+ "rows": [
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 0,
+   "internal": 125,
+   "external": 96,
+   "businessDays": 21,
+   "capacityPerWorkday": 12.2,
+   "released": 199
+  },
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 1,
+   "internal": 132,
+   "external": 61,
+   "businessDays": 19,
+   "capacityPerWorkday": 11.2,
+   "released": 186
+  },
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 2,
+   "internal": 155,
+   "external": 81,
+   "businessDays": 22,
+   "capacityPerWorkday": 14.3,
+   "released": 216
+  },
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 3,
+   "internal": 124,
+   "external": 71,
+   "businessDays": 20,
+   "capacityPerWorkday": 11.8,
+   "released": 181
+  },
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 4,
+   "internal": 161,
+   "external": 91,
+   "businessDays": 21,
+   "capacityPerWorkday": 16.0,
+   "released": 220
+  },
+  {
+   "region": "north",
+   "reason": "replenishment",
+   "monthIndex": 5,
+   "internal": 158,
+   "external": 94,
+   "businessDays": 22,
+   "capacityPerWorkday": 14.5,
+   "released": 233
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 0,
+   "internal": 86,
+   "external": 60,
+   "businessDays": 21,
+   "capacityPerWorkday": 9.4,
+   "released": 140
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 1,
+   "internal": 115,
+   "external": 52,
+   "businessDays": 19,
+   "capacityPerWorkday": 10.1,
+   "released": 148
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 2,
+   "internal": 105,
+   "external": 51,
+   "businessDays": 22,
+   "capacityPerWorkday": 9.0,
+   "released": 143
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 3,
+   "internal": 99,
+   "external": 77,
+   "businessDays": 20,
+   "capacityPerWorkday": 10.7,
+   "released": 172
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 4,
+   "internal": 108,
+   "external": 79,
+   "businessDays": 21,
+   "capacityPerWorkday": 9.8,
+   "released": 170
+  },
+  {
+   "region": "north",
+   "reason": "ecommerce",
+   "monthIndex": 5,
+   "internal": 116,
+   "external": 75,
+   "businessDays": 22,
+   "capacityPerWorkday": 9.4,
+   "released": 180
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 0,
+   "internal": 38,
+   "external": 28,
+   "businessDays": 21,
+   "capacityPerWorkday": 3.7,
+   "released": 62
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 1,
+   "internal": 53,
+   "external": 27,
+   "businessDays": 19,
+   "capacityPerWorkday": 5.7,
+   "released": 74
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 2,
+   "internal": 57,
+   "external": 27,
+   "businessDays": 22,
+   "capacityPerWorkday": 4.2,
+   "released": 75
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 3,
+   "internal": 53,
+   "external": 27,
+   "businessDays": 20,
+   "capacityPerWorkday": 5.0,
+   "released": 73
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 4,
+   "internal": 47,
+   "external": 22,
+   "businessDays": 21,
+   "capacityPerWorkday": 3.6,
+   "released": 66
+  },
+  {
+   "region": "north",
+   "reason": "assistance",
+   "monthIndex": 5,
+   "internal": 44,
+   "external": 27,
+   "businessDays": 22,
+   "capacityPerWorkday": 4.0,
+   "released": 63
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 0,
+   "internal": 29,
+   "external": 14,
+   "businessDays": 21,
+   "capacityPerWorkday": 2.3,
+   "released": 38
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 1,
+   "internal": 30,
+   "external": 17,
+   "businessDays": 19,
+   "capacityPerWorkday": 3.3,
+   "released": 42
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 2,
+   "internal": 29,
+   "external": 17,
+   "businessDays": 22,
+   "capacityPerWorkday": 2.6,
+   "released": 41
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 3,
+   "internal": 30,
+   "external": 24,
+   "businessDays": 20,
+   "capacityPerWorkday": 2.9,
+   "released": 49
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 4,
+   "internal": 29,
+   "external": 24,
+   "businessDays": 21,
+   "capacityPerWorkday": 3.3,
+   "released": 50
+  },
+  {
+   "region": "north",
+   "reason": "returns",
+   "monthIndex": 5,
+   "internal": 29,
+   "external": 21,
+   "businessDays": 22,
+   "capacityPerWorkday": 2.6,
+   "released": 44
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 0,
+   "internal": 206,
+   "external": 89,
+   "businessDays": 21,
+   "capacityPerWorkday": 16.3,
+   "released": 265
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 1,
+   "internal": 226,
+   "external": 99,
+   "businessDays": 19,
+   "capacityPerWorkday": 23.0,
+   "released": 287
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 2,
+   "internal": 230,
+   "external": 99,
+   "businessDays": 22,
+   "capacityPerWorkday": 19.8,
+   "released": 315
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 3,
+   "internal": 230,
+   "external": 104,
+   "businessDays": 20,
+   "capacityPerWorkday": 19.8,
+   "released": 316
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 4,
+   "internal": 270,
+   "external": 145,
+   "businessDays": 21,
+   "capacityPerWorkday": 23.3,
+   "released": 363
+  },
+  {
+   "region": "central",
+   "reason": "replenishment",
+   "monthIndex": 5,
+   "internal": 239,
+   "external": 93,
+   "businessDays": 22,
+   "capacityPerWorkday": 17.6,
+   "released": 313
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 0,
+   "internal": 171,
+   "external": 94,
+   "businessDays": 21,
+   "capacityPerWorkday": 15.3,
+   "released": 236
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 1,
+   "internal": 146,
+   "external": 87,
+   "businessDays": 19,
+   "capacityPerWorkday": 13.9,
+   "released": 225
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 2,
+   "internal": 187,
+   "external": 104,
+   "businessDays": 22,
+   "capacityPerWorkday": 17.5,
+   "released": 264
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 3,
+   "internal": 225,
+   "external": 94,
+   "businessDays": 20,
+   "capacityPerWorkday": 16.9,
+   "released": 282
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 4,
+   "internal": 176,
+   "external": 73,
+   "businessDays": 21,
+   "capacityPerWorkday": 13.4,
+   "released": 219
+  },
+  {
+   "region": "central",
+   "reason": "ecommerce",
+   "monthIndex": 5,
+   "internal": 221,
+   "external": 113,
+   "businessDays": 22,
+   "capacityPerWorkday": 17.9,
+   "released": 288
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 0,
+   "internal": 69,
+   "external": 28,
+   "businessDays": 21,
+   "capacityPerWorkday": 5.1,
+   "released": 93
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 1,
+   "internal": 102,
+   "external": 29,
+   "businessDays": 19,
+   "capacityPerWorkday": 8.3,
+   "released": 114
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 2,
+   "internal": 88,
+   "external": 33,
+   "businessDays": 22,
+   "capacityPerWorkday": 6.8,
+   "released": 109
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 3,
+   "internal": 104,
+   "external": 31,
+   "businessDays": 20,
+   "capacityPerWorkday": 8.1,
+   "released": 126
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 4,
+   "internal": 87,
+   "external": 28,
+   "businessDays": 21,
+   "capacityPerWorkday": 5.9,
+   "released": 101
+  },
+  {
+   "region": "central",
+   "reason": "assistance",
+   "monthIndex": 5,
+   "internal": 98,
+   "external": 44,
+   "businessDays": 22,
+   "capacityPerWorkday": 8.2,
+   "released": 127
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 0,
+   "internal": 44,
+   "external": 25,
+   "businessDays": 21,
+   "capacityPerWorkday": 3.5,
+   "released": 66
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 1,
+   "internal": 58,
+   "external": 20,
+   "businessDays": 19,
+   "capacityPerWorkday": 5.5,
+   "released": 76
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 2,
+   "internal": 61,
+   "external": 26,
+   "businessDays": 22,
+   "capacityPerWorkday": 4.7,
+   "released": 83
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 3,
+   "internal": 53,
+   "external": 19,
+   "businessDays": 20,
+   "capacityPerWorkday": 4.5,
+   "released": 62
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 4,
+   "internal": 51,
+   "external": 22,
+   "businessDays": 21,
+   "capacityPerWorkday": 4.4,
+   "released": 67
+  },
+  {
+   "region": "central",
+   "reason": "returns",
+   "monthIndex": 5,
+   "internal": 59,
+   "external": 26,
+   "businessDays": 22,
+   "capacityPerWorkday": 5.2,
+   "released": 81
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 0,
+   "internal": 150,
+   "external": 76,
+   "businessDays": 21,
+   "capacityPerWorkday": 13.2,
+   "released": 221
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 1,
+   "internal": 185,
+   "external": 111,
+   "businessDays": 19,
+   "capacityPerWorkday": 20.2,
+   "released": 265
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 2,
+   "internal": 216,
+   "external": 98,
+   "businessDays": 22,
+   "capacityPerWorkday": 18.4,
+   "released": 272
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 3,
+   "internal": 186,
+   "external": 66,
+   "businessDays": 20,
+   "capacityPerWorkday": 16.9,
+   "released": 225
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 4,
+   "internal": 156,
+   "external": 99,
+   "businessDays": 21,
+   "capacityPerWorkday": 13.7,
+   "released": 246
+  },
+  {
+   "region": "south",
+   "reason": "replenishment",
+   "monthIndex": 5,
+   "internal": 206,
+   "external": 119,
+   "businessDays": 22,
+   "capacityPerWorkday": 18.9,
+   "released": 286
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 0,
+   "internal": 112,
+   "external": 69,
+   "businessDays": 21,
+   "capacityPerWorkday": 9.8,
+   "released": 160
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 1,
+   "internal": 146,
+   "external": 89,
+   "businessDays": 19,
+   "capacityPerWorkday": 14.0,
+   "released": 211
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 2,
+   "internal": 147,
+   "external": 64,
+   "businessDays": 22,
+   "capacityPerWorkday": 12.4,
+   "released": 202
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 3,
+   "internal": 193,
+   "external": 72,
+   "businessDays": 20,
+   "capacityPerWorkday": 15.3,
+   "released": 240
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 4,
+   "internal": 174,
+   "external": 98,
+   "businessDays": 21,
+   "capacityPerWorkday": 14.4,
+   "released": 236
+  },
+  {
+   "region": "south",
+   "reason": "ecommerce",
+   "monthIndex": 5,
+   "internal": 186,
+   "external": 86,
+   "businessDays": 22,
+   "capacityPerWorkday": 16.3,
+   "released": 256
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 0,
+   "internal": 66,
+   "external": 26,
+   "businessDays": 21,
+   "capacityPerWorkday": 5.8,
+   "released": 87
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 1,
+   "internal": 57,
+   "external": 36,
+   "businessDays": 19,
+   "capacityPerWorkday": 6.2,
+   "released": 87
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 2,
+   "internal": 64,
+   "external": 35,
+   "businessDays": 22,
+   "capacityPerWorkday": 5.5,
+   "released": 87
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 3,
+   "internal": 63,
+   "external": 28,
+   "businessDays": 20,
+   "capacityPerWorkday": 5.1,
+   "released": 81
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 4,
+   "internal": 58,
+   "external": 30,
+   "businessDays": 21,
+   "capacityPerWorkday": 5.1,
+   "released": 83
+  },
+  {
+   "region": "south",
+   "reason": "assistance",
+   "monthIndex": 5,
+   "internal": 71,
+   "external": 38,
+   "businessDays": 22,
+   "capacityPerWorkday": 6.6,
+   "released": 104
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 0,
+   "internal": 40,
+   "external": 27,
+   "businessDays": 21,
+   "capacityPerWorkday": 4.1,
+   "released": 60
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 1,
+   "internal": 36,
+   "external": 18,
+   "businessDays": 19,
+   "capacityPerWorkday": 3.5,
+   "released": 49
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 2,
+   "internal": 46,
+   "external": 20,
+   "businessDays": 22,
+   "capacityPerWorkday": 3.3,
+   "released": 64
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 3,
+   "internal": 44,
+   "external": 30,
+   "businessDays": 20,
+   "capacityPerWorkday": 4.2,
+   "released": 68
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 4,
+   "internal": 36,
+   "external": 25,
+   "businessDays": 21,
+   "capacityPerWorkday": 3.6,
+   "released": 54
+  },
+  {
+   "region": "south",
+   "reason": "returns",
+   "monthIndex": 5,
+   "internal": 48,
+   "external": 18,
+   "businessDays": 22,
+   "capacityPerWorkday": 3.2,
+   "released": 57
+  }
+ ]
 }

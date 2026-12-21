@@ -1,31 +1,250 @@
 {
-  "notice": "100% synthetic portfolio sample. No operational, customer, supplier, company, or financial data.",
+  "notice": "100% synthetic portfolio sample for a fictional electronics retail and distribution-center operation. No operational, customer, supplier, company, or financial data.",
   "months": {
-    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-    "pt": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
+    "en": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "pt": [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+    ]
   },
   "regions": {
     "all": {
-      "skus": 1248, "critical": 14, "coverage": 2.4, "otif": 91.2,
-      "stock": [860, 910, 875, 940, 990, 960, 1035, 1005, 1090, 1120, 1080, 1175],
-      "demand": [650, 690, 720, 675, 740, 710, 760, 785, 730, 810, 790, 835],
-      "requests": 7, "lowCoverage": 3, "overdue": 2
-    },
-    "north": {
-      "skus": 486, "critical": 6, "coverage": 2.1, "otif": 88.6,
-      "stock": [320, 350, 340, 365, 390, 372, 415, 400, 440, 458, 432, 478],
-      "demand": [270, 281, 290, 285, 307, 296, 319, 330, 310, 345, 336, 351],
-      "requests": 3, "lowCoverage": 2, "overdue": 1
+      "skus": 1918,
+      "critical": 47,
+      "coverage": 3.9,
+      "otif": 89.9,
+      "stock": [
+        4726,
+        4750,
+        4859,
+        4728,
+        4877,
+        4911,
+        4911,
+        4992,
+        5150,
+        5162,
+        5225,
+        5257
+      ],
+      "demand": [
+        1232,
+        1338,
+        1378,
+        1252,
+        1272,
+        1257,
+        1317,
+        1496,
+        1292,
+        1346,
+        1401,
+        1286
+      ],
+      "requests": 36,
+      "lowCoverage": 23,
+      "overdue": 17
     },
     "south": {
-      "skus": 762, "critical": 8, "coverage": 2.6, "otif": 93.4,
-      "stock": [540, 560, 535, 575, 600, 588, 620, 605, 650, 662, 648, 697],
-      "demand": [380, 409, 430, 390, 433, 414, 441, 455, 420, 465, 454, 484],
-      "requests": 4, "lowCoverage": 1, "overdue": 1
+      "skus": 612,
+      "critical": 7,
+      "coverage": 4.1,
+      "otif": 88.8,
+      "stock": [
+        1434,
+        1391,
+        1401,
+        1357,
+        1435,
+        1401,
+        1355,
+        1329,
+        1365,
+        1381,
+        1436,
+        1469
+      ],
+      "demand": [
+        431,
+        360,
+        448,
+        336,
+        389,
+        399,
+        330,
+        414,
+        365,
+        336,
+        387,
+        378
+      ],
+      "requests": 7,
+      "lowCoverage": 2,
+      "overdue": 5
+    },
+    "west": {
+      "skus": 438,
+      "critical": 11,
+      "coverage": 4.1,
+      "otif": 91.5,
+      "stock": [
+        1128,
+        1123,
+        1158,
+        1129,
+        1114,
+        1158,
+        1202,
+        1229,
+        1254,
+        1300,
+        1295,
+        1271
+      ],
+      "demand": [
+        254,
+        292,
+        308,
+        267,
+        258,
+        329,
+        297,
+        349,
+        301,
+        322,
+        363,
+        306
+      ],
+      "requests": 6,
+      "lowCoverage": 7,
+      "overdue": 2
+    },
+    "east": {
+      "skus": 521,
+      "critical": 13,
+      "coverage": 4.4,
+      "otif": 88.4,
+      "stock": [
+        1279,
+        1301,
+        1324,
+        1285,
+        1321,
+        1326,
+        1289,
+        1316,
+        1379,
+        1343,
+        1367,
+        1411
+      ],
+      "demand": [
+        306,
+        393,
+        317,
+        369,
+        319,
+        299,
+        375,
+        414,
+        361,
+        377,
+        374,
+        315
+      ],
+      "requests": 13,
+      "lowCoverage": 8,
+      "overdue": 5
+    },
+    "north": {
+      "skus": 347,
+      "critical": 16,
+      "coverage": 2.6,
+      "otif": 91.9,
+      "stock": [
+        885,
+        935,
+        976,
+        957,
+        1007,
+        1026,
+        1065,
+        1118,
+        1152,
+        1138,
+        1127,
+        1106
+      ],
+      "demand": [
+        241,
+        293,
+        305,
+        280,
+        306,
+        230,
+        315,
+        319,
+        265,
+        311,
+        277,
+        287
+      ],
+      "requests": 10,
+      "lowCoverage": 6,
+      "overdue": 5
     }
   },
   "hero": {
-    "internal": [302, 318, 335, 321, 360, 351, 379, 390, 402, 415, 404, 430],
-    "external": [112, 107, 118, 125, 113, 120, 115, 121, 108, 128, 124, 132]
+    "internal": [
+      1195,
+      1249,
+      1310,
+      1369,
+      1444,
+      1462,
+      1521,
+      1524,
+      1603,
+      1600,
+      1579,
+      1552
+    ],
+    "external": [
+      434,
+      412,
+      385,
+      357,
+      358,
+      355,
+      374,
+      404,
+      401,
+      434,
+      468,
+      499
+    ]
   }
 }
